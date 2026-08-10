@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Vantage runtime / user config
+app_settings.json
+roi_config.json
+*.log
+
+# Large media (bring your own FLIR footage)
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.ts
+*.m4v
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+.claude/

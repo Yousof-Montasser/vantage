@@ -1,0 +1,8 @@
+# Python deps for the OCR->TAK app. Install into a venv:  pip install -r requirements.txt
+# NOTE: Tkinter is required but is NOT a pip package. On macOS (Homebrew): brew install python-tk@3.13
+#       On Debian/Ubuntu: apt install python3-tk
+paddlepaddle==3.3.1
+paddleocr==3.7.0
+opencv-contrib-python==4.10.0.84
+Pillow==12.2.0
+numpy==2.3.5
